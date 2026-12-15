@@ -9,7 +9,42 @@
 ## Today
 
 <!-- charts:start -->
-_The first run will fill this section with today's charts and movers._
+**2026-12-16** — US App Store, 25 positions per chart
+
+### Free · Overall
+
+Top: frenzy - friends only (#1) · Muse from Meta (#2) · Trump Accounts: Official App (#3)
+Movers: 🆕 frenzy - friends only (#1), 🆕 Muse from Meta (#2), 🆕 Trump Accounts: Official App (#3), 🆕 TikTok Pro - Events (#4), 🆕 ChatGPT (#5) +20 more
+
+### Top Grossing · Overall
+
+Top: ChatGPT (#1) · YouTube (#2) · TikTok - Videos, Shop & LIVE (#3)
+Movers: 🆕 ChatGPT (#1), 🆕 YouTube (#2), 🆕 TikTok - Videos, Shop & LIVE (#3), 🆕 Paramount+ (#4), 🆕 Snapchat (#5) +20 more
+
+### Free · Productivity
+
+Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
+Movers: 🆕 Muse from Meta (#1), 🆕 ChatGPT (#2), 🆕 Claude by Anthropic (#3), 🆕 Google Gemini (#4), 🆕 Claude Duet by Anthropic (#5) +20 more
+
+### Free · Photo & Video
+
+Top: KICK - Live Streaming (#1) · CapCut: Video & Photo Editor (#2) · Instagram (#3)
+Movers: 🆕 KICK - Live Streaming (#1), 🆕 CapCut: Video & Photo Editor (#2), 🆕 Instagram (#3), 🆕 YouTube (#4), 🆕 Snapchat (#5) +20 more
+
+### Free · Utilities
+
+Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
+Movers: 🆕 frenzy - friends only (#1), 🆕 Google (#2), 🆕 Google Chrome (#3), 🆕 Cleanup: Phone Storage Cleaner (#4), 🆕 Google Authenticator (#5) +20 more
+
+### Free · Finance
+
+Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Capital One Mobile (#3)
+Movers: 🆕 Trump Accounts: Official App (#1), 🆕 Kalshi: Trade Sports & Events (#2), 🆕 Capital One Mobile (#3), 🆕 PayPal - Pay, Send, Save (#4), 🆕 OnePay – Mobile Banking (#5) +20 more
+
+### Free · Health & Fitness
+
+Top: BitePal: Food Calorie Tracker (#1) · Planet Fitness (#2) · Flo Cycle & Period Tracker (#3)
+Movers: 🆕 BitePal: Food Calorie Tracker (#1), 🆕 Planet Fitness (#2), 🆕 Flo Cycle & Period Tracker (#3), 🆕 Oura (#4), 🆕 LADDER Strength Training Plans (#5) +20 more
 <!-- charts:end -->
 
 > Rules: top 25 of each chart, via the [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json) feeds (genre-filtered, decade-stable) with the [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/) preferred for the overall free chart. Keyless — no API keys, no scraping of private endpoints.
