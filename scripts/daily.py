@@ -198,8 +198,14 @@ def has_entry(date_str):
     prev_month = (datetime.strptime(date_str, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m")
     for month in {date_str[:7], prev_month}:
         p = DATA_DIR / f"{month}.jsonl"
-        if p.exists() and f'"date": "{date_str}"' in p.read_text(encoding="utf-8"):
-            return True
+        if not p.exists():
+            continue
+        for raw in p.read_text(encoding="utf-8").splitlines():
+            try:
+                if json.loads(raw)["date"] == date_str:
+                    return True
+            except (json.JSONDecodeError, KeyError):
+                continue
     return False
 
 
