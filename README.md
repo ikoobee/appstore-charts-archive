@@ -13,13 +13,13 @@
 
 ### Free · Overall
 
-Top: frenzy - friends only (#1) · Muse from Meta (#2) · Trump Accounts: Official App (#3)
-Movers: 🆕 frenzy - friends only (#1), 🆕 Muse from Meta (#2), 🆕 Trump Accounts: Official App (#3), 🆕 TikTok Pro - Events (#4), 🆕 ChatGPT (#5) +20 more
+Top: frenzy - friends only (#1) · Muse from Meta (#2) · TikTok Pro - Events (#3)
+Movers: 🆕 frenzy - friends only (#1), 🆕 Muse from Meta (#2), 🆕 TikTok Pro - Events (#3), 🆕 ChatGPT (#4), 🆕 Trump Accounts: Official App (#5) +20 more
 
 ### Top Grossing · Overall
 
-Top: ChatGPT (#1) · YouTube (#2) · TikTok - Videos, Shop & LIVE (#3)
-Movers: 🆕 ChatGPT (#1), 🆕 YouTube (#2), 🆕 TikTok - Videos, Shop & LIVE (#3), 🆕 Paramount+ (#4), 🆕 Snapchat (#5) +20 more
+Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
+Movers: 🆕 ChatGPT (#1), 🆕 TikTok - Videos, Shop & LIVE (#2), 🆕 YouTube (#3), 🆕 Snapchat (#4), 🆕 Instagram (#5) +20 more
 
 ### Free · Productivity
 
@@ -29,17 +29,17 @@ Movers: 🆕 Muse from Meta (#1), 🆕 ChatGPT (#2), 🆕 Claude by Anthropic (#
 ### Free · Photo & Video
 
 Top: KICK - Live Streaming (#1) · CapCut: Video & Photo Editor (#2) · Instagram (#3)
-Movers: 🆕 KICK - Live Streaming (#1), 🆕 CapCut: Video & Photo Editor (#2), 🆕 Instagram (#3), 🆕 YouTube (#4), 🆕 Snapchat (#5) +20 more
+Movers: 🆕 KICK - Live Streaming (#1), 🆕 CapCut: Video & Photo Editor (#2), 🆕 Instagram (#3), 🆕 YouTube (#4), 🆕 Edits: Video Editor (#5) +20 more
 
 ### Free · Utilities
 
 Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: 🆕 frenzy - friends only (#1), 🆕 Google (#2), 🆕 Google Chrome (#3), 🆕 Cleanup: Phone Storage Cleaner (#4), 🆕 Google Authenticator (#5) +20 more
+Movers: 🆕 frenzy - friends only (#1), 🆕 Google (#2), 🆕 Google Chrome (#3), 🆕 Google Authenticator (#4), 🆕 Cleanup: Phone Storage Cleaner (#5) +20 more
 
 ### Free · Finance
 
-Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Capital One Mobile (#3)
-Movers: 🆕 Trump Accounts: Official App (#1), 🆕 Kalshi: Trade Sports & Events (#2), 🆕 Capital One Mobile (#3), 🆕 PayPal - Pay, Send, Save (#4), 🆕 OnePay – Mobile Banking (#5) +20 more
+Top: Trump Accounts: Official App (#1) · Capital One Mobile (#2) · Kalshi: Trade Sports & Events (#3)
+Movers: 🆕 Trump Accounts: Official App (#1), 🆕 Capital One Mobile (#2), 🆕 Kalshi: Trade Sports & Events (#3), 🆕 PayPal - Pay, Send, Save (#4), 🆕 DFAS myPay (#5) +20 more
 
 ### Free · Health & Fitness
 
