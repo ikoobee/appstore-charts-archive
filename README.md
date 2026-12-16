@@ -4,7 +4,7 @@
 
 ![daily workflow](https://github.com/ikoobee/appstore-charts-archive/actions/workflows/daily.yml/badge.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
-**中文**：App Store 美区榜单每日归档——总榜 + 独立开发相关品类榜（生产力/影像/工具/财务/健康）+ 畅销总榜，每日自动记录位次。位次历史是市场验证的原料：谁在爬榜、谁在掉榜，一目了然。
+[中文文档](README.zh-CN.md) · English
 
 ## Today
 
