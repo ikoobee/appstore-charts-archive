@@ -11,42 +11,42 @@
 ## 今日榜单
 
 <!-- charts:start -->
-**2026-12-20** — US App Store, 25 positions per chart
+**2026-12-21** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
-Top: frenzy - friends only (#1) · Muse from Meta (#2) · TikTok Pro - Events (#3)
-Movers: 🆕 Untraced: Find the Suspect (#11), 🆕 ReelShort - Stream Drama & TV (#18), 🆕 Kalshi: Trade Sports & Events (#20), 🆕 Life360: Family Safety & GPS (#21), 🆕 Waymo (#23) · ⬆ PineDrama - Short Dramas (9→7), ⬆ CapCut: Video & Photo Editor (12→10), ⬆ DoorDash: Food, Grocery, More (16→14), ⬆ Netflix Game Controller (5→4), ⬆ Google Gemini (13→12) · ⬇ Capital One Shopping: Save Now (11→15), ⬇ Trump Accounts: Official App (10→13), ⬇ Google (15→17), ⬇ ChatGPT (4→5), ⬇ Shop: Track, Pay, Discover (7→8)
+Top: Muse from Meta (#1) · frenzy - friends only (#2) · TikTok Pro - Events (#3)
+Movers: 🆕 Temu: Shop Like a Billionaire (#21), 🆕 VIZIO Remote (Official) (#23) · ⬆ Walmart: Shopping & Savings (16→13), ⬆ ReelShort - Stream Drama & TV (18→15), ⬆ Whatnot: Shop, Sell, Connect (22→19), ⬆ Threads (24→22), ⬆ Muse from Meta (2→1) · ⬇ Google Maps (19→24), ⬇ DoorDash: Food, Grocery, More (14→18), ⬇ frenzy - friends only (1→2), ⬇ Shop: Track, Pay, Discover (8→9), ⬇ CapCut: Video & Photo Editor (10→11)
 
 ### Top Grossing · Overall
 
 Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: 🆕 Pokémon GO (#23), 🆕 ReelShort - Stream Drama & TV (#24) · ⬆ Disney+ (19→11), ⬆ Roblox (8→6), ⬆ Tinder Dating App: Date & Chat (22→20) · ⬇ Instagram (6→8), ⬇ YouTube Music (15→17), ⬇ Royal Match (11→12), ⬇ Crunchyroll (12→13), ⬇ Gossip Harbor®: Merge & Story (13→14)
+Movers: 🆕 Royal Kingdom (#25) · ⬆ Royal Match (12→10), ⬆ Roblox (6→5), ⬆ Peacock TV: Stream TV & Movies (9→8), ⬆ Gossip Harbor®: Merge & Story (14→13), ⬆ Candy Crush Saga (16→15) · ⬇ Snapchat (5→6), ⬇ Instagram (8→9), ⬇ Claude by Anthropic (10→11), ⬇ Disney+ (11→12), ⬇ Crunchyroll (13→14)
 
 ### Free · Productivity
 
 Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
-Movers: 🆕 Perplexity: AI Agent & Search (#22) · ⬆ Smart Home Manager (22→18), ⬆ Grok Bot (13→10), ⬆ Meta AI (8→6), ⬆ Link to Windows (15→13), ⬆ Yahoo Mail: Your Email & Inbox (21→19) · ⬇ Latent: Focus Timelapse (19→23), ⬇ Google Calendar: Get Organized (20→24), ⬇ Google Docs (11→14), ⬇ Microsoft Authenticator (7→9), ⬇ Microsoft Word (18→20)
+Movers: ⬆ HP (21→18), ⬆ Perplexity: AI Agent & Search (22→19), ⬆ Google Calendar: Get Organized (24→21), ⬆ BePresent: Screen Time Control (25→22), ⬆ Grok (8→7) · ⬇ Smart Home Manager (18→25), ⬇ Microsoft Word (20→23), ⬇ Claude Duet by Anthropic (7→8), ⬇ Yahoo Mail: Your Email & Inbox (19→20), ⬇ Latent: Focus Timelapse (23→24)
 
 ### Free · Photo & Video
 
 Top: CapCut: Video & Photo Editor (#1) · Instagram (#2) · YouTube (#3)
-Movers: 🆕 SCRL: Photo Collage Maker (#24) · ⬆ Framed - Take Aesthetic Photos (25→18), ⬆ FaceAlly: AI Baby & Age Editor (21→16), ⬆ Aura Frames (9→5), ⬆ Dazz Cam - Vintage Camera (19→15), ⬆ Frameo (12→9) · ⬇ KICK - Live Streaming (8→11), ⬇ YouTube Studio (16→19), ⬇ WayShot:Aesthetic Photo Editor (17→20), ⬇ Canva: AI Video & Photo Editor (6→8), ⬇ Twitch: Live Streaming (11→13)
+Movers: ⬆ Framed - Take Aesthetic Photos (18→15), ⬆ Frameo (9→7), ⬆ WayShot:Aesthetic Photo Editor (20→18), ⬆ SCRL: Photo Collage Maker (24→22), ⬆ Aura Frames (5→4) · ⬇ Dazz Cam - Vintage Camera (15→20), ⬇ Canva: AI Video & Photo Editor (8→10), ⬇ KICK - Live Streaming (11→13), ⬇ ism: Retro Camera & Vintage (22→24), ⬇ Snapchat (4→5)
 
 ### Free · Utilities
 
 Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: 🆕 Ornelyx: AI Home Design (#21), 🆕 Universal TV Remote Control・ (#22) · ⬆ Bambu Handy (15→11), ⬆ Govee Home (9→6), ⬆ Blink Home Monitor (17→15), ⬆ Sony | Sound Connect (21→19), ⬆ TV Remote Control · Universal (22→20) · ⬇ Microsoft Edge (7→13), ⬇ My Spectrum (20→23), ⬇ Google Authenticator (5→7), ⬇ DuckDuckGo, optional Duck.ai (23→24), ⬇ Xfinity (24→25)
+Movers: 🆕 Tin Can - Companion App (#17), 🆕 Wallux : Wallpapers & Widgets (#25) · ⬆ Blink Home Monitor (15→12), ⬆ Bambu Handy (11→9), ⬆ Universal TV Remote · (17→15), ⬆ Google Authenticator (7→6), ⬆ Apple Support (9→8) · ⬇ TV Remote Control · Universal (20→24), ⬇ Microsoft Edge (13→16), ⬇ My Verizon (8→10), ⬇ Epic Games (16→18), ⬇ Govee Home (6→7)
 
 ### Free · Finance
 
 Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Capital One Mobile (#3)
-Movers: ⬆ Taptap Send: Money Transfer (23→17), ⬆ Zip - Buy Now, Pay Later (22→18), ⬆ Polymarket: Trade Live Sports (16→13), ⬆ Grant Cash Advance (25→22), ⬆ MoneyLion: Cash Advance App (25→23) · ⬇ Fidelity Investments (18→24), ⬇ Blaire: Budget & Savings Goals (15→20), ⬇ DFAS myPay (2→5), ⬇ Progressive (12→15), ⬇ Brigit: Cash Advance & Credit (22→25)
+Movers: 🆕 Cleo AI: Cash Advance & Budget (#23), 🆕 Remitly: Send money & transfer (#24), 🆕 Klover - Instant Cash Advance (#25) · ⬆ Brigit: Cash Advance & Credit (25→14), ⬆ Grant Cash Advance (22→16), ⬆ MoneyLion: Cash Advance App (23→19), ⬆ Rocket Money - Bills & Budgets (12→9), ⬆ Dave: Credit, Cash & Money App (16→13) · ⬇ DFAS myPay (5→11), ⬇ Progressive (15→21), ⬇ Taptap Send: Money Transfer (17→22), ⬇ Atlas - Rewards Credit Card (14→17), ⬇ Chase Mobile®: Bank & Invest (10→12)
 
 ### Free · Health & Fitness
 
-Top: Oura (#1) · Flo Cycle & Period Tracker (#2) · Planet Fitness (#3)
-Movers: 🆕 Hume Health (#21) · ⬆ Heartica: Heart Rate Monitor (24→17), ⬆ MenuFit - Healthy Food & Deals (11→5), ⬆ Hatch Sleep (22→16), ⬆ Yuka - Food & Cosmetic Scanner (14→11), ⬆ Cal AI - Calorie Tracker (15→12) · ⬇ Sweatcoin Walking Step Counter (13→24), ⬇ BitePal: Food Calorie Tracker (4→10), ⬇ Kaiser Permanente (12→18), ⬇ Scrambly: Earn Money Walking (10→14), ⬇ Aetna Health (6→9)
+Top: Oura (#1) · Planet Fitness (#2) · Flo Cycle & Period Tracker (#3)
+Movers: ⬆ Sweatcoin Walking Step Counter (24→16), ⬆ BitePal: Food Calorie Tracker (10→6), ⬆ Hatch Sleep (16→12), ⬆ Motivation - Daily quotes (25→22), ⬆ Cal AI - Calorie Tracker (12→10) · ⬇ Kaiser Permanente (18→25), ⬇ MenuFit - Healthy Food & Deals (5→9), ⬇ Yuka - Food & Cosmetic Scanner (11→15), ⬇ Heartica: Heart Rate Monitor (17→20), ⬇ Aetna Health (9→11)
 <!-- charts:end -->
 
 > 规则：每榜 Top 25，经 [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json)（带品类过滤，十年稳定）抓取，总榜优先走 [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/)。免凭证——无需 API key，不碰私有端点。
