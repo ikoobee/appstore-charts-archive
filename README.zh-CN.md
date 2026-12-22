@@ -11,42 +11,42 @@
 ## 今日榜单
 
 <!-- charts:start -->
-**2026-12-21** — US App Store, 25 positions per chart
+**2026-12-22** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
-Top: Muse from Meta (#1) · frenzy - friends only (#2) · TikTok Pro - Events (#3)
-Movers: 🆕 Temu: Shop Like a Billionaire (#21), 🆕 VIZIO Remote (Official) (#23) · ⬆ Walmart: Shopping & Savings (16→13), ⬆ ReelShort - Stream Drama & TV (18→15), ⬆ Whatnot: Shop, Sell, Connect (22→19), ⬆ Threads (24→22), ⬆ Muse from Meta (2→1) · ⬇ Google Maps (19→24), ⬇ DoorDash: Food, Grocery, More (14→18), ⬇ frenzy - friends only (1→2), ⬇ Shop: Track, Pay, Discover (8→9), ⬇ CapCut: Video & Photo Editor (10→11)
+Top: Trump Accounts: Official App (#1) · Muse from Meta (#2) · frenzy - friends only (#3)
+Movers: 🆕 Google Antigravity (#11), 🆕 Playout: Get Rewarded (#17) · ⬆ Trump Accounts: Official App (14→1), ⬆ BlinkDrama - HD Short Dramas (17→16), ⬆ Threads (22→21) · ⬇ ReelShort - Stream Drama & TV (15→25), ⬇ Capital One Shopping: Save Now (15→24), ⬇ Untraced: Find the Suspect (10→14), ⬇ X (18→22), ⬇ WhatsApp (19→23)
 
 ### Top Grossing · Overall
 
 Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: 🆕 Royal Kingdom (#25) · ⬆ Royal Match (12→10), ⬆ Roblox (6→5), ⬆ Peacock TV: Stream TV & Movies (9→8), ⬆ Gossip Harbor®: Merge & Story (14→13), ⬆ Candy Crush Saga (16→15) · ⬇ Snapchat (5→6), ⬇ Instagram (8→9), ⬇ Claude by Anthropic (10→11), ⬇ Disney+ (11→12), ⬇ Crunchyroll (13→14)
+Movers: 🆕 Kingshot (#15), 🆕 Whiteout Survival (#17) · ⬆ Snapchat (6→4), ⬆ Instagram (9→7), ⬆ Claude by Anthropic (11→9), ⬆ Paramount+ (7→6) · ⬇ MONOPOLY GO! (4→10), ⬇ Tinder Dating App: Date & Chat (19→24), ⬇ Candy Crush Saga (15→18), ⬇ YouTube Music (17→20), ⬇ LinkedIn: Job Search & Career (21→23)
 
 ### Free · Productivity
 
 Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
-Movers: ⬆ HP (21→18), ⬆ Perplexity: AI Agent & Search (22→19), ⬆ Google Calendar: Get Organized (24→21), ⬆ BePresent: Screen Time Control (25→22), ⬆ Grok (8→7) · ⬇ Smart Home Manager (18→25), ⬇ Microsoft Word (20→23), ⬇ Claude Duet by Anthropic (7→8), ⬇ Yahoo Mail: Your Email & Inbox (19→20), ⬇ Latent: Focus Timelapse (23→24)
+Movers: 🆕 Google Antigravity (#4) · ⬆ Microsoft Word (23→19), ⬆ Microsoft Authenticator (9→7), ⬆ Smart Home Manager (25→24) · ⬇ Perplexity: AI Agent & Search (19→23), ⬇ BePresent: Screen Time Control (22→25), ⬇ Meta AI (6→8), ⬇ Grok (7→9), ⬇ Claude Duet by Anthropic (8→10)
 
 ### Free · Photo & Video
 
 Top: CapCut: Video & Photo Editor (#1) · Instagram (#2) · YouTube (#3)
-Movers: ⬆ Framed - Take Aesthetic Photos (18→15), ⬆ Frameo (9→7), ⬆ WayShot:Aesthetic Photo Editor (20→18), ⬆ SCRL: Photo Collage Maker (24→22), ⬆ Aura Frames (5→4) · ⬇ Dazz Cam - Vintage Camera (15→20), ⬇ Canva: AI Video & Photo Editor (8→10), ⬇ KICK - Live Streaming (11→13), ⬇ ism: Retro Camera & Vintage (22→24), ⬇ Snapchat (4→5)
+Movers: ⬆ YouTube Studio (19→16), ⬆ Cantina: AI Video & Characters (9→7), ⬆ Picsart AI Photo Editor, Video (17→15), ⬆ Hypic - Photo Editor & AI Art (21→19), ⬆ SCRL: Photo Collage Maker (22→20) · ⬇ Framed - Take Aesthetic Photos (15→24), ⬇ Frameo (7→8), ⬇ Google Photos: Backup & Edit (8→9), ⬇ Twitch: Live Streaming (12→13), ⬇ FaceAlly: AI Baby & Age Editor (16→17)
 
 ### Free · Utilities
 
 Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: 🆕 Tin Can - Companion App (#17), 🆕 Wallux : Wallpapers & Widgets (#25) · ⬆ Blink Home Monitor (15→12), ⬆ Bambu Handy (11→9), ⬆ Universal TV Remote · (17→15), ⬆ Google Authenticator (7→6), ⬆ Apple Support (9→8) · ⬇ TV Remote Control · Universal (20→24), ⬇ Microsoft Edge (13→16), ⬇ My Verizon (8→10), ⬇ Epic Games (16→18), ⬇ Govee Home (6→7)
+Movers: 🆕 Vita - Core Station (#18) · ⬆ Microsoft Edge (16→11), ⬆ My Verizon (10→7), ⬆ Google Authenticator (6→5), ⬆ AT&T (11→10), ⬆ Tin Can - Companion App (17→16) · ⬇ Bambu Handy (9→12), ⬇ Blink Home Monitor (12→15), ⬇ Universal TV Remote · (15→17), ⬇ Epic Games (18→20), ⬇ Brave Browser & Search Engine (19→21)
 
 ### Free · Finance
 
 Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Capital One Mobile (#3)
-Movers: 🆕 Cleo AI: Cash Advance & Budget (#23), 🆕 Remitly: Send money & transfer (#24), 🆕 Klover - Instant Cash Advance (#25) · ⬆ Brigit: Cash Advance & Credit (25→14), ⬆ Grant Cash Advance (22→16), ⬆ MoneyLion: Cash Advance App (23→19), ⬆ Rocket Money - Bills & Budgets (12→9), ⬆ Dave: Credit, Cash & Money App (16→13) · ⬇ DFAS myPay (5→11), ⬇ Progressive (15→21), ⬇ Taptap Send: Money Transfer (17→22), ⬇ Atlas - Rewards Credit Card (14→17), ⬇ Chase Mobile®: Bank & Invest (10→12)
+Movers: ⬆ Progressive (21→14), ⬆ Fidelity Investments (24→18), ⬆ Chase Mobile®: Bank & Invest (12→9), ⬆ PayPal - Pay, Send, Save (6→4), ⬆ Venmo (8→7) · ⬇ Polymarket: Trade Live Sports (15→21), ⬇ Citi Mobile® (20→23), ⬇ Rocket Money - Bills & Budgets (9→11), ⬇ Tilt: Cash Advance & Credit (18→20), ⬇ Cash App (4→5)
 
 ### Free · Health & Fitness
 
-Top: Oura (#1) · Planet Fitness (#2) · Flo Cycle & Period Tracker (#3)
-Movers: ⬆ Sweatcoin Walking Step Counter (24→16), ⬆ BitePal: Food Calorie Tracker (10→6), ⬆ Hatch Sleep (16→12), ⬆ Motivation - Daily quotes (25→22), ⬆ Cal AI - Calorie Tracker (12→10) · ⬇ Kaiser Permanente (18→25), ⬇ MenuFit - Healthy Food & Deals (5→9), ⬇ Yuka - Food & Cosmetic Scanner (11→15), ⬇ Heartica: Heart Rate Monitor (17→20), ⬇ Aetna Health (9→11)
+Top: Planet Fitness (#1) · Oura (#2) · Flo Cycle & Period Tracker (#3)
+Movers: 🆕 I am - Daily Affirmations (#25) · ⬆ Kaiser Permanente (25→18), ⬆ Crunch Fitness (19→13), ⬆ Aetna Health (11→6), ⬆ New EōS Fitness (22→17), ⬆ Scrambly: Earn Money Walking (14→12) · ⬇ Hatch Sleep (12→19), ⬇ Tolan: Your Friendly Guide (17→21), ⬇ LADDER Strength Training Plans (5→7), ⬇ Garmin Connect™ (8→10), ⬇ ClassPass: Fitness & Wellness (18→20)
 <!-- charts:end -->
 
 > 规则：每榜 Top 25，经 [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json)（带品类过滤，十年稳定）抓取，总榜优先走 [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/)。免凭证——无需 API key，不碰私有端点。
