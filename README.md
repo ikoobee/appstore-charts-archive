@@ -9,42 +9,42 @@
 ## Today
 
 <!-- charts:start -->
-**2026-12-22** — US App Store, 25 positions per chart
+**2026-12-23** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
-Top: Trump Accounts: Official App (#1) · Muse from Meta (#2) · frenzy - friends only (#3)
-Movers: 🆕 Google Antigravity (#11), 🆕 Playout: Get Rewarded (#17) · ⬆ Trump Accounts: Official App (14→1), ⬆ BlinkDrama - HD Short Dramas (17→16), ⬆ Threads (22→21) · ⬇ ReelShort - Stream Drama & TV (15→25), ⬇ Capital One Shopping: Save Now (15→24), ⬇ Untraced: Find the Suspect (10→14), ⬇ X (18→22), ⬇ WhatsApp (19→23)
+Top: Trump Accounts: Official App (#1) · frenzy - friends only (#2) · Muse from Meta (#3)
+Movers: 🆕 Target: Shop. Style. Save. (#18) · ⬆ BlinkDrama - HD Short Dramas (16→12), ⬆ Claude by Anthropic (10→8), ⬆ frenzy - friends only (3→2), ⬆ CapCut: Video & Photo Editor (12→11), ⬆ Playout: Get Rewarded (17→16) · ⬇ Untraced: Find the Suspect (14→22), ⬇ Google Antigravity (11→14), ⬇ Gmail - Email by Google (22→25), ⬇ Muse from Meta (2→3), ⬇ Vinted: Pre-loved marketplace (8→9)
 
 ### Top Grossing · Overall
 
 Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: 🆕 Kingshot (#15), 🆕 Whiteout Survival (#17) · ⬆ Snapchat (6→4), ⬆ Instagram (9→7), ⬆ Claude by Anthropic (11→9), ⬆ Paramount+ (7→6) · ⬇ MONOPOLY GO! (4→10), ⬇ Tinder Dating App: Date & Chat (19→24), ⬇ Candy Crush Saga (15→18), ⬇ YouTube Music (17→20), ⬇ LinkedIn: Job Search & Career (21→23)
+Movers: ⬆ MONOPOLY GO! (10→4), ⬆ CapCut: Video & Photo Editor (19→17), ⬆ Gossip Harbor®: Merge & Story (13→12), ⬆ HBO Max: Stream Movies & TV (16→15), ⬆ YouTube Music (20→19) · ⬇ Whiteout Survival (17→21), ⬇ Paramount+ (6→8), ⬇ Snapchat (4→5), ⬇ Roblox (5→6), ⬇ Peacock TV: Stream TV & Movies (8→9)
 
 ### Free · Productivity
 
 Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
-Movers: 🆕 Google Antigravity (#4) · ⬆ Microsoft Word (23→19), ⬆ Microsoft Authenticator (9→7), ⬆ Smart Home Manager (25→24) · ⬇ Perplexity: AI Agent & Search (19→23), ⬇ BePresent: Screen Time Control (22→25), ⬇ Meta AI (6→8), ⬇ Grok (7→9), ⬇ Claude Duet by Anthropic (8→10)
+Movers: 🆕 Dropbox: Cloud Storage Backup (#25) · ⬆ Perplexity: AI Agent & Search (23→21), ⬆ Smart Home Manager (24→22), ⬆ Google Gemini (5→4), ⬆ Grok Bot (11→10), ⬆ Microsoft Outlook (15→14) · ⬇ Google Calendar: Get Organized (21→23), ⬇ Yahoo Mail: Your Email & Inbox (22→24), ⬇ Google Antigravity (4→5), ⬇ Claude Duet by Anthropic (10→11), ⬇ Link to Windows (14→15)
 
 ### Free · Photo & Video
 
 Top: CapCut: Video & Photo Editor (#1) · Instagram (#2) · YouTube (#3)
-Movers: ⬆ YouTube Studio (19→16), ⬆ Cantina: AI Video & Characters (9→7), ⬆ Picsart AI Photo Editor, Video (17→15), ⬆ Hypic - Photo Editor & AI Art (21→19), ⬆ SCRL: Photo Collage Maker (22→20) · ⬇ Framed - Take Aesthetic Photos (15→24), ⬇ Frameo (7→8), ⬇ Google Photos: Backup & Edit (8→9), ⬇ Twitch: Live Streaming (12→13), ⬇ FaceAlly: AI Baby & Age Editor (16→17)
+Movers: ⬆ Framed - Take Aesthetic Photos (24→20), ⬆ TikTok Studio (25→22), ⬆ Hypic - Photo Editor & AI Art (19→17), ⬆ Canva: AI Video & Photo Editor (10→9), ⬆ Twitch: Live Streaming (13→12) · ⬇ FaceAlly: AI Baby & Age Editor (17→23), ⬇ Lightroom Photo Editor & Video (22→25), ⬇ Google Photos: Backup & Edit (9→10), ⬇ KICK - Live Streaming (12→13), ⬇ Picsart AI Photo Editor, Video (15→16)
 
 ### Free · Utilities
 
 Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: 🆕 Vita - Core Station (#18) · ⬆ Microsoft Edge (16→11), ⬆ My Verizon (10→7), ⬆ Google Authenticator (6→5), ⬆ AT&T (11→10), ⬆ Tin Can - Companion App (17→16) · ⬇ Bambu Handy (9→12), ⬇ Blink Home Monitor (12→15), ⬇ Universal TV Remote · (15→17), ⬇ Epic Games (18→20), ⬇ Brave Browser & Search Engine (19→21)
+Movers: 🆕 PDF Reader: Scanner & OCR Scan (#17) · ⬆ Tin Can - Companion App (16→12), ⬆ SmartClean AI: Storage Cleaner (25→22), ⬆ My Spectrum (22→20) · ⬇ Epic Games (20→25), ⬇ Sony | Sound Connect (19→21), ⬇ Brave Browser & Search Engine (21→23), ⬇ Universal TV Remote Control・ (22→24), ⬇ Bambu Handy (12→13)
 
 ### Free · Finance
 
-Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Capital One Mobile (#3)
-Movers: ⬆ Progressive (21→14), ⬆ Fidelity Investments (24→18), ⬆ Chase Mobile®: Bank & Invest (12→9), ⬆ PayPal - Pay, Send, Save (6→4), ⬆ Venmo (8→7) · ⬇ Polymarket: Trade Live Sports (15→21), ⬇ Citi Mobile® (20→23), ⬇ Rocket Money - Bills & Budgets (9→11), ⬇ Tilt: Cash Advance & Credit (18→20), ⬇ Cash App (4→5)
+Top: Trump Accounts: Official App (#1) · Capital One Mobile (#2) · PayPal - Pay, Send, Save (#3)
+Movers: ⬆ DFAS myPay (12→7), ⬆ Wells Fargo Mobile® (22→18), ⬆ Fidelity Investments (18→15), ⬆ Capital One Mobile (3→2), ⬆ PayPal - Pay, Send, Save (4→3) · ⬇ Brigit: Cash Advance & Credit (15→21), ⬇ State Farm® (21→25), ⬇ Kalshi: Trade Sports & Events (2→4), ⬇ Venmo (7→8), ⬇ Klarna: Smarter everyday money (8→9)
 
 ### Free · Health & Fitness
 
 Top: Planet Fitness (#1) · Oura (#2) · Flo Cycle & Period Tracker (#3)
-Movers: 🆕 I am - Daily Affirmations (#25) · ⬆ Kaiser Permanente (25→18), ⬆ Crunch Fitness (19→13), ⬆ Aetna Health (11→6), ⬆ New EōS Fitness (22→17), ⬆ Scrambly: Earn Money Walking (14→12) · ⬇ Hatch Sleep (12→19), ⬇ Tolan: Your Friendly Guide (17→21), ⬇ LADDER Strength Training Plans (5→7), ⬇ Garmin Connect™ (8→10), ⬇ ClassPass: Fitness & Wellness (18→20)
+Movers: 🆕 Surest (#19) · ⬆ New EōS Fitness (17→13), ⬆ Tolan: Your Friendly Guide (21→18), ⬆ Garmin Connect™ (10→8), ⬆ Kaiser Permanente (18→16), ⬆ BitePal: Food Calorie Tracker (5→4) · ⬇ Steppa - Step Challenges (15→24), ⬇ Sweatcoin Walking Step Counter (15→20), ⬇ AHEALTH: Get Healthy Get Paid (8→12), ⬇ Hatch Sleep (19→23), ⬇ MyFitnessPal: Calorie Counter (22→25)
 <!-- charts:end -->
 
 > Rules: top 25 of each chart, via the [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json) feeds (genre-filtered, decade-stable) with the [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/) preferred for the overall free chart. Keyless — no API keys, no scraping of private endpoints.
