@@ -11,42 +11,42 @@
 ## 今日榜单
 
 <!-- charts:start -->
-**2026-12-25** — US App Store, 25 positions per chart
+**2026-12-26** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
-Top: Trump Accounts: Official App (#1) · frenzy - friends only (#2) · Muse from Meta (#3)
-Movers: 🆕 Meta AI (#8), 🆕 Aura Frames (#9), 🆕 Santa Tracker - Track Santa (#11), 🆕 Frameo (#13), 🆕 NORAD Tracks Santa Claus (#15) +3 more · ⬆ VIZIO Remote (Official) (23→20), ⬆ Netflix Game Controller (5→4) · ⬇ Google (16→24), ⬇ Shop: Track, Pay, Discover (10→16), ⬇ Amazon Prime Video (15→21), ⬇ Vinted: Pre-loved marketplace (9→14), ⬇ BlinkDrama - HD Short Dramas (13→18)
+Top: frenzy - friends only (#1) · Netflix Game Controller (#2) · Muse from Meta (#3)
+Movers: 🆕 Skylight App (#12), 🆕 Bambu Handy (#14), 🆕 Bose (#15), 🆕 Garmin Connect™ (#18), 🆕 HBO Max: Stream Movies & TV (#19) +3 more · ⬆ Oura (23→10), ⬆ Amazon Alexa (25→13), ⬆ tonies (17→6), ⬆ Aura Frames (9→5), ⬆ Frameo (13→9) · ⬇ PineDrama - Short Dramas (7→22), ⬇ CapCut: Video & Photo Editor (12→24), ⬇ Claude by Anthropic (10→21), ⬇ ChatGPT (6→11), ⬇ Trump Accounts: Official App (1→4)
 
 ### Top Grossing · Overall
 
 Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: ⬆ Paramount+ (8→5), ⬆ YouTube Music (19→16), ⬆ Tinder Dating App: Date & Chat (24→22), ⬆ Roblox (5→4), ⬆ Gossip Harbor®: Merge & Story (12→11) · ⬇ MONOPOLY GO! (4→7), ⬇ Facebook (20→23), ⬇ Whiteout Survival (23→25), ⬇ Instagram (7→8), ⬇ Royal Match (11→12)
+Movers: 🆕 Skylight App (#5), 🆕 Free Fire: Winterlands (#20) · ⬆ Duolingo: Learn Languages (25→21), ⬆ Candy Crush Saga (18→17) · ⬇ Kingshot (19→24), ⬇ MONOPOLY GO! (7→10), ⬇ YouTube Music (16→19), ⬇ Paramount+ (5→7), ⬇ Crunchyroll (13→15)
 
 ### Free · Productivity
 
-Top: Muse from Meta (#1) · ChatGPT (#2) · Meta AI (#3)
-Movers: 🆕 Microsoft OneDrive (#21) · ⬆ Link to Windows (14→10), ⬆ HP (20→16), ⬆ Meta AI (6→3), ⬆ Perplexity: AI Agent & Search (22→19), ⬆ TranslateAll: Live Translator (25→22) · ⬇ Microsoft Word (19→25), ⬇ Microsoft Authenticator (10→13), ⬇ Google Antigravity (7→9), ⬇ Google Docs (16→18), ⬇ Google Sheets (18→20)
+Top: Muse from Meta (#1) · Meta AI (#2) · ChatGPT (#3)
+Movers: 🆕 eCalendar - Daily Planner (#10), 🆕 Brick - Ditch Distractions (#13), 🆕 Widgetsmith (#21) · ⬆ Microsoft OneDrive (21→12), ⬆ Link to Windows (10→7), ⬆ Yahoo Mail: Your Email & Inbox (24→22), ⬆ Meta AI (3→2) · ⬇ Google Docs (18→25), ⬇ Perplexity: AI Agent & Search (19→24), ⬇ Claude Duet by Anthropic (12→16), ⬇ Microsoft Authenticator (13→17), ⬇ VPN - Super Unlimited Proxy (11→14)
 
 ### Free · Photo & Video
 
-Top: Aura Frames (#1) · CapCut: Video & Photo Editor (#2) · Frameo (#3)
-Movers: 🆕 Canon Camera Connect (#16), 🆕 Uhale (#17), 🆕 Catch Santa In My House! (#18), 🆕 ReelMe: AI Photo & Video (#20), 🆕 GlassCamera: Film Camera (#23) · ⬆ DJI Mimo (25→15), ⬆ FaceAlly: AI Baby & Age Editor (20→14), ⬆ Skylight App (11→6), ⬆ Frameo (5→3), ⬆ Shots: Photo & Video Generator (15→13) · ⬇ KICK - Live Streaming (14→24), ⬇ Twitch: Live Streaming (13→19), ⬇ Hypic - Photo Editor & AI Art (17→22), ⬇ Picsart AI Photo Editor, Video (18→21), ⬇ Dazz Cam - Vintage Camera (22→25)
+Top: Aura Frames (#1) · Frameo (#2) · Skylight App (#3)
+Movers: 🆕 KODAK Photo Printer (#12), 🆕 Canon Mini Print (#16), 🆕 instax mini Link (#19), 🆕 instax UP! -Scan instax photos (#20), 🆕 Insta360 (#21) +2 more · ⬆ Canon Camera Connect (16→9), ⬆ Uhale (17→10), ⬆ Amazon Photos: Photo & Video (12→7), ⬆ DJI Mimo (15→11), ⬆ Skylight App (6→3) · ⬇ Cantina: AI Video & Characters (9→15), ⬇ Canva: AI Video & Photo Editor (11→17), ⬇ Twitch: Live Streaming (19→25), ⬇ Edits: Video Editor (8→13), ⬇ Google Photos: Backup & Edit (10→14)
 
 ### Free · Utilities
 
-Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: 🆕 Connect IQ™ Store (#14), 🆕 Google Family Link (#16), 🆕 Segway Mobility (#19), 🆕 Dice Roller! (#23), 🆕 Tuya: Smart Life, Smart Living (#24) · ⬆ Sony | Sound Connect (19→9), ⬆ Tin Can - Companion App (15→8), ⬆ Bambu Handy (11→5), ⬆ Wallux : Wallpapers & Widgets (21→15), ⬆ Govee Home (8→7) · ⬇ Google Authenticator (5→10), ⬇ Vita - Core Station (16→21), ⬇ Blink Home Monitor (17→22), ⬇ My Verizon (7→11), ⬇ Proton VPN: Fast & Secure (13→17)
+Top: frenzy - friends only (#1) · Bambu Handy (#2) · Tin Can - Companion App (#3)
+Movers: 🆕 HelloBlink (#9), 🆕 Fun Print (#14), 🆕 AiMOR (#15), 🆕 Flash Studio (#16), 🆕 Liene Photo (#17) +3 more · ⬆ Connect IQ™ Store (14→7), ⬆ Segway Mobility (19→13), ⬆ Tuya: Smart Life, Smart Living (24→18), ⬆ Epic Games (25→19), ⬆ Tin Can - Companion App (8→3) · ⬇ Google Authenticator (10→20), ⬇ Apple Support (12→22), ⬇ Cleanup: Phone Storage Cleaner (4→11), ⬇ Google Chrome (3→8), ⬇ TV Remote - Universal Control (6→10)
 
 ### Free · Finance
 
 Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Cash App (#3)
-Movers: 🆕 MyCardWallet. (#17), 🆕 Robinhood: Trading & Investing (#23) · ⬆ Polymarket: Trade Live Sports (21→15), ⬆ Fidelity Investments (16→13), ⬆ Remitly: Send money & transfer (24→21), ⬆ Cash App (5→3), ⬆ Venmo (8→6) · ⬇ DFAS myPay (6→11), ⬇ Wells Fargo Mobile® (17→22), ⬇ Dave: Credit, Cash & Money App (14→18), ⬇ MoneyLion: Cash Advance App (20→24), ⬇ Tilt: Cash Advance & Credit (21→25)
+Movers: ⬆ Robinhood: Trading & Investing (23→16), ⬆ MyCardWallet. (17→12), ⬆ Polymarket: Trade Live Sports (15→11), ⬆ Remitly: Send money & transfer (21→18), ⬆ Intuit Credit Karma (22→19) · ⬇ DFAS myPay (11→17), ⬇ Progressive (16→22), ⬇ Dave: Credit, Cash & Money App (18→24), ⬇ Grant Cash Advance (19→25), ⬇ Chase Mobile®: Bank & Invest (10→13)
 
 ### Free · Health & Fitness
 
-Top: Oura (#1) · Garmin Connect™ (#2) · Boxbollen / Footbollen (#3)
-Movers: 🆕 Boxbollen / Footbollen (#3), 🆕 Google Health (Fitbit) (#5), 🆕 VeryFit (#7), 🆕 WHOOP (#11), 🆕 Da Fit (#14) +2 more · ⬆ Hume Health (19→9), ⬆ Hatch Sleep (12→4), ⬆ Garmin Connect™ (4→2) · ⬇ MenuFit - Healthy Food & Deals (11→25), ⬇ BitePal: Food Calorie Tracker (5→18), ⬇ Cal AI - Calorie Tracker (9→21), ⬇ AHEALTH: Get Healthy Get Paid (15→24), ⬇ Aetna Health (8→16)
+Top: Oura (#1) · Garmin Connect™ (#2) · Hatch Sleep (#3)
+Movers: 🆕 Therabody (#12), 🆕 RingConn (#13), 🆕 BIGGERFIVE (#16), 🆕 FitCloudPro (#17), 🆕 Zepp (#19) +3 more · ⬆ GloryFit (23→10), ⬆ Da Rings (17→11), ⬆ Da Fit (14→9), ⬆ MenuFit - Healthy Food & Deals (25→21), ⬆ WHOOP (11→8) · ⬇ Planet Fitness (8→22), ⬇ Flo Cycle & Period Tracker (6→14), ⬇ LADDER Strength Training Plans (12→18), ⬇ I am - Daily Affirmations (19→25), ⬇ Strava: Run, Bike, Walk (10→15)
 <!-- charts:end -->
 
 > 规则：每榜 Top 25，经 [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json)（带品类过滤，十年稳定）抓取，总榜优先走 [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/)。免凭证——无需 API key，不碰私有端点。
