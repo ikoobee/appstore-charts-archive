@@ -11,42 +11,42 @@
 ## 今日榜单
 
 <!-- charts:start -->
-**2026-12-28** — US App Store, 25 positions per chart
+**2026-12-29** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
-Top: frenzy - friends only (#1) · Muse from Meta (#2) · Netflix Game Controller (#3)
-Movers: 🆕 NetShort - Popular Dramas & TV (#22), 🆕 DramaBox - Stream Drama Shorts (#23) · ⬆ CapCut: Video & Photo Editor (21→13), ⬆ BlinkDrama - HD Short Dramas (17→10), ⬆ Claude by Anthropic (14→9), ⬆ HBO Max: Stream Movies & TV (18→14), ⬆ Whatnot: Shop, Sell, Connect (22→18) · ⬇ Meta AI (13→25), ⬇ Aura Frames (6→11), ⬇ Skylight App (12→17), ⬇ Amazon Alexa (20→24), ⬇ Frameo (9→12)
+Top: frenzy - friends only (#1) · Muse from Meta (#2) · TikTok Pro - Events (#3)
+Movers: 🆕 MyTSA PreCheck ID (#13), 🆕 Depop - Buy & Sell Clothes (#25) · ⬆ NetShort - Popular Dramas & TV (22→16), ⬆ Whatnot: Shop, Sell, Connect (18→14), ⬆ Playout: Get Rewarded (15→12), ⬆ Google Gemini (21→18), ⬆ TikTok Pro - Events (5→3) · ⬇ Frameo (12→24), ⬇ VIZIO Remote (Official) (16→22), ⬇ DFAS myPay (14→19), ⬇ Shop: Track, Pay, Discover (16→21), ⬇ Aura Frames (11→15)
 
 ### Top Grossing · Overall
 
 Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: ⬆ Kingshot (24→19), ⬆ Whiteout Survival (25→21), ⬆ MONOPOLY GO! (7→6), ⬆ Snapchat (8→7), ⬆ Paramount+ (9→8) · ⬇ Skylight App (6→13), ⬇ YouTube Music (19→22), ⬇ CapCut: Video & Photo Editor (20→23), ⬇ Gmail - Email by Google (22→25), ⬇ HBO Max: Stream Movies & TV (16→17)
+Movers: ⬆ CapCut: Video & Photo Editor (23→20), ⬆ Facebook (25→22), ⬆ Instagram (11→9), ⬆ Claude by Anthropic (12→10), ⬆ Duolingo: Learn Languages (5→4) · ⬇ MONOPOLY GO! (6→11), ⬇ Whiteout Survival (21→25), ⬇ Tinder Dating App: Date & Chat (20→23), ⬇ Gossip Harbor®: Merge & Story (10→12), ⬇ Skylight App (13→15)
 
 ### Free · Productivity
 
 Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
-Movers: 🆕 SocialLite-Block Reels&Shorts (#19) · ⬆ Microsoft Authenticator (17→14), ⬆ Google Sheets (25→22), ⬆ Claude Duet by Anthropic (12→10), ⬆ Google Drive (13→11), ⬆ HP (18→16) · ⬇ Microsoft OneDrive (15→21), ⬇ eCalendar - Daily Planner (10→15), ⬇ Meta AI (3→5), ⬇ Brick - Ditch Distractions (16→18), ⬇ Link to Windows (7→8)
+Movers: ⬆ Microsoft Authenticator (14→9), ⬆ Microsoft Copilot (20→15), ⬆ Google Sheets (22→18), ⬆ Google Calendar: Get Organized (24→20), ⬆ Google Docs (25→21) · ⬇ Brick - Ditch Distractions (18→24), ⬇ Google Antigravity (13→17), ⬇ Microsoft OneDrive (21→25), ⬇ Link to Windows (8→10), ⬇ Perplexity: AI Agent & Search (20→22)
 
 ### Free · Photo & Video
 
-Top: Aura Frames (#1) · Frameo (#2) · CapCut: Video & Photo Editor (#3)
-Movers: 🆕 Retake AI Face & Selfie Editor (#24) · ⬆ KICK - Live Streaming (18→7), ⬆ SCRL: Photo Collage Maker (23→15), ⬆ Twitch: Live Streaming (19→14), ⬆ YouTube Studio (22→17), ⬆ Shots: Photo & Video Generator (25→22) · ⬇ KODAK Photo Printer (15→21), ⬇ Canon Camera Connect (14→18), ⬇ WayShot:Aesthetic Photo Editor (21→25), ⬇ Amazon Photos: Photo & Video (8→11), ⬇ Uhale (13→16)
+Top: CapCut: Video & Photo Editor (#1) · Aura Frames (#2) · Frameo (#3)
+Movers: ⬆ Picsart AI Photo Editor, Video (24→18), ⬆ WayShot:Aesthetic Photo Editor (25→19), ⬆ Shots: Photo & Video Generator (22→17), ⬆ Hypic - Photo Editor & AI Art (23→20), ⬆ CapCut: Video & Photo Editor (3→1) · ⬇ Uhale (16→22), ⬇ Canon Camera Connect (18→24), ⬇ KICK - Live Streaming (7→10), ⬇ TikTok Studio (22→25), ⬇ DJI Mimo (19→21)
 
 ### Free · Utilities
 
-Top: frenzy - friends only (#1) · Bambu Handy (#2) · Google (#3)
-Movers: ⬆ Google Authenticator (17→11), ⬆ Blink Home Monitor (22→16), ⬆ Apple Support (15→10), ⬆ AT&T (25→20), ⬆ PinVela: GPS Location (18→14) · ⬇ HelloBlink (11→21), ⬇ Flash Studio (13→19), ⬇ Tin Can - Companion App (4→8), ⬇ Starlink (20→24), ⬇ Google Family Link (12→15)
+Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
+Movers: 🆕 Clean Up Phone Storage: CleanX (#22) · ⬆ AT&T (20→11), ⬆ Xfinity (25→16), ⬆ My Verizon (13→9), ⬆ Proton VPN: Fast & Secure (18→14), ⬆ Starlink (24→20) · ⬇ Google Family Link (15→25), ⬇ Connect IQ™ Store (12→18), ⬇ Tin Can - Companion App (8→13), ⬇ Universal TV Remote · (20→24), ⬇ Sony | Sound Connect (9→12)
 
 ### Free · Finance
 
-Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Capital One Mobile (#3)
-Movers: 🆕 Instant Cash Advance: Meridian (#24), 🆕 TradingView: Track All Markets (#25) · ⬆ SoFi: Mobile Bank & Investing (22→17), ⬆ EveryDollar: Budget Management (18→15), ⬆ Grant Cash Advance (21→18), ⬆ Rocket Money - Bills & Budgets (8→6), ⬆ Fidelity Investments (14→12) · ⬇ Intuit Credit Karma (19→23), ⬇ Progressive (16→19), ⬇ Klarna: Smarter everyday money (7→9), ⬇ MyCardWallet. (12→14), ⬇ Cash App (3→4)
+Top: Trump Accounts: Official App (#1) · DFAS myPay (#2) · Kalshi: Trade Sports & Events (#3)
+Movers: ⬆ DFAS myPay (17→2), ⬆ Wells Fargo Mobile® (25→18), ⬆ Progressive (19→14), ⬆ Bank of America Mobile Banking (25→20), ⬆ Citi Mobile® (21→17) · ⬇ MyCardWallet. (14→22), ⬇ Grant Cash Advance (18→24), ⬇ EveryDollar: Budget Management (15→19), ⬇ Cash App (4→6), ⬇ OnePay – Mobile Banking (8→10)
 
 ### Free · Health & Fitness
 
-Top: Oura (#1) · Hatch Sleep (#2) · LADDER Strength Training Plans (#3)
-Movers: 🆕 Sweatmates: Partner Fitness (#11), 🆕 BetterMe Well-Being Coach (#15), 🆕 AllTrails: Hike, Bike & Run (#24) · ⬆ BitePal: Food Calorie Tracker (13→5), ⬆ Aetna Health (25→19), ⬆ LADDER Strength Training Plans (8→3), ⬆ AHEALTH: Get Healthy Get Paid (21→16), ⬆ Cal AI - Calorie Tracker (22→17) · ⬇ WHOOP (12→25), ⬇ Boxbollen / Footbollen (5→13), ⬇ VeryFit (7→14), ⬇ Google Health (Fitbit) (6→10), ⬇ Garmin Connect™ (2→4)
+Top: LADDER Strength Training Plans (#1) · Oura (#2) · BitePal: Food Calorie Tracker (#3)
+Movers: ⬆ Aetna Health (19→12), ⬆ ClassPass: Fitness & Wellness (21→16), ⬆ Tolan: Your Friendly Guide (23→18), ⬆ Crunch Fitness (24→19), ⬆ Cal AI - Calorie Tracker (17→13) · ⬇ Google Health (Fitbit) (10→17), ⬇ BetterMe Well-Being Coach (15→22), ⬇ Hume Health (6→10), ⬇ Garmin Connect™ (4→7), ⬇ Hevy - Workout Tracker Gym Log (22→25)
 <!-- charts:end -->
 
 > 规则：每榜 Top 25，经 [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json)（带品类过滤，十年稳定）抓取，总榜优先走 [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/)。免凭证——无需 API key，不碰私有端点。
