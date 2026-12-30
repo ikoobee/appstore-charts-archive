@@ -9,42 +9,42 @@
 ## Today
 
 <!-- charts:start -->
-**2026-12-29** — US App Store, 25 positions per chart
+**2026-12-30** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
 Top: frenzy - friends only (#1) · Muse from Meta (#2) · TikTok Pro - Events (#3)
-Movers: 🆕 MyTSA PreCheck ID (#13), 🆕 Depop - Buy & Sell Clothes (#25) · ⬆ NetShort - Popular Dramas & TV (22→16), ⬆ Whatnot: Shop, Sell, Connect (18→14), ⬆ Playout: Get Rewarded (15→12), ⬆ Google Gemini (21→18), ⬆ TikTok Pro - Events (5→3) · ⬇ Frameo (12→24), ⬇ VIZIO Remote (Official) (16→22), ⬇ DFAS myPay (14→19), ⬇ Shop: Track, Pay, Discover (16→21), ⬇ Aura Frames (11→15)
+Movers: ⬆ MyTSA PreCheck ID (13→6), ⬆ Google (23→18), ⬆ Google Gemini (18→15), ⬆ DoorDash: Food, Grocery, More (20→17), ⬆ Shop: Track, Pay, Discover (21→19) · ⬇ Walmart: Shopping & Savings (12→25), ⬇ HBO Max: Stream Movies & TV (17→20), ⬇ Netflix Game Controller (6→7), ⬇ ChatGPT (7→8), ⬇ PineDrama - Short Dramas (8→9)
 
 ### Top Grossing · Overall
 
 Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: ⬆ CapCut: Video & Photo Editor (23→20), ⬆ Facebook (25→22), ⬆ Instagram (11→9), ⬆ Claude by Anthropic (12→10), ⬆ Duolingo: Learn Languages (5→4) · ⬇ MONOPOLY GO! (6→11), ⬇ Whiteout Survival (21→25), ⬇ Tinder Dating App: Date & Chat (20→23), ⬇ Gossip Harbor®: Merge & Story (10→12), ⬇ Skylight App (13→15)
+Movers: ⬆ MONOPOLY GO! (11→6), ⬆ Facebook (22→19), ⬆ Gmail - Email by Google (24→21), ⬆ Crunchyroll (16→14), ⬆ Disney+ (18→16) · ⬇ Skylight App (15→24), ⬇ LinkedIn: Job Search & Career (21→25), ⬇ Kingshot (19→22), ⬇ Paramount+ (7→9), ⬇ Peacock TV: Stream TV & Movies (8→10)
 
 ### Free · Productivity
 
 Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
-Movers: ⬆ Microsoft Authenticator (14→9), ⬆ Microsoft Copilot (20→15), ⬆ Google Sheets (22→18), ⬆ Google Calendar: Get Organized (24→20), ⬆ Google Docs (25→21) · ⬇ Brick - Ditch Distractions (18→24), ⬇ Google Antigravity (13→17), ⬇ Microsoft OneDrive (21→25), ⬇ Link to Windows (8→10), ⬇ Perplexity: AI Agent & Search (20→22)
+Movers: ⬆ SocialLite-Block Reels&Shorts (19→15), ⬆ Microsoft Word (25→23), ⬆ Microsoft Authenticator (9→8), ⬆ Microsoft Outlook (14→13), ⬆ Google Sheets (18→17) · ⬇ Microsoft Copilot (15→18), ⬇ Google Antigravity (17→19), ⬇ Smart Home Manager (23→25), ⬇ Grok (8→9), ⬇ VPN - Super Unlimited Proxy (13→14)
 
 ### Free · Photo & Video
 
-Top: CapCut: Video & Photo Editor (#1) · Aura Frames (#2) · Frameo (#3)
-Movers: ⬆ Picsart AI Photo Editor, Video (24→18), ⬆ WayShot:Aesthetic Photo Editor (25→19), ⬆ Shots: Photo & Video Generator (22→17), ⬆ Hypic - Photo Editor & AI Art (23→20), ⬆ CapCut: Video & Photo Editor (3→1) · ⬇ Uhale (16→22), ⬇ Canon Camera Connect (18→24), ⬇ KICK - Live Streaming (7→10), ⬇ TikTok Studio (22→25), ⬇ DJI Mimo (19→21)
+Top: CapCut: Video & Photo Editor (#1) · Aura Frames (#2) · Instagram (#3)
+Movers: ⬆ SCRL: Photo Collage Maker (14→10), ⬆ TikTok Studio (25→21), ⬆ Canon PRINT (25→22), ⬆ Instagram (5→3), ⬆ Canva: AI Video & Photo Editor (13→11) · ⬇ KICK - Live Streaming (10→14), ⬇ DJI Mimo (21→24), ⬇ Skylight App (4→6), ⬇ Amazon Photos: Photo & Video (11→13), ⬇ Frameo (3→4)
 
 ### Free · Utilities
 
 Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: 🆕 Clean Up Phone Storage: CleanX (#22) · ⬆ AT&T (20→11), ⬆ Xfinity (25→16), ⬆ My Verizon (13→9), ⬆ Proton VPN: Fast & Secure (18→14), ⬆ Starlink (24→20) · ⬇ Google Family Link (15→25), ⬇ Connect IQ™ Store (12→18), ⬇ Tin Can - Companion App (8→13), ⬇ Universal TV Remote · (20→24), ⬇ Sony | Sound Connect (9→12)
+Movers: 🆕 AR Ruler Measuring Tape：Metrix (#17) · ⬆ My Spectrum (23→14), ⬆ Clean Up Phone Storage: CleanX (22→19), ⬆ Google Authenticator (8→6), ⬆ Proton VPN: Fast & Secure (14→12), ⬆ Microsoft Edge (15→13) · ⬇ Tin Can - Companion App (13→20), ⬇ Connect IQ™ Store (18→24), ⬇ Sony | Sound Connect (12→16), ⬇ Blink Home Monitor (19→22), ⬇ Tuya: Smart Life, Smart Living (22→25)
 
 ### Free · Finance
 
-Top: Trump Accounts: Official App (#1) · DFAS myPay (#2) · Kalshi: Trade Sports & Events (#3)
-Movers: ⬆ DFAS myPay (17→2), ⬆ Wells Fargo Mobile® (25→18), ⬆ Progressive (19→14), ⬆ Bank of America Mobile Banking (25→20), ⬆ Citi Mobile® (21→17) · ⬇ MyCardWallet. (14→22), ⬇ Grant Cash Advance (18→24), ⬇ EveryDollar: Budget Management (15→19), ⬇ Cash App (4→6), ⬇ OnePay – Mobile Banking (8→10)
+Top: Trump Accounts: Official App (#1) · Capital One Mobile (#2) · Kalshi: Trade Sports & Events (#3)
+Movers: 🆕 GEICO Mobile - Car Insurance (#21) · ⬆ Wells Fargo Mobile® (18→15), ⬆ Intuit Credit Karma (25→22), ⬆ Capital One Mobile (4→2), ⬆ State Farm® (21→19), ⬆ Cash App (6→5) · ⬇ EveryDollar: Budget Management (19→25), ⬇ Polymarket: Trade Live Sports (15→18), ⬇ DFAS myPay (2→4), ⬇ PayPal - Pay, Send, Save (5→6), ⬇ Klarna: Smarter everyday money (11→12)
 
 ### Free · Health & Fitness
 
-Top: LADDER Strength Training Plans (#1) · Oura (#2) · BitePal: Food Calorie Tracker (#3)
-Movers: ⬆ Aetna Health (19→12), ⬆ ClassPass: Fitness & Wellness (21→16), ⬆ Tolan: Your Friendly Guide (23→18), ⬆ Crunch Fitness (24→19), ⬆ Cal AI - Calorie Tracker (17→13) · ⬇ Google Health (Fitbit) (10→17), ⬇ BetterMe Well-Being Coach (15→22), ⬇ Hume Health (6→10), ⬇ Garmin Connect™ (4→7), ⬇ Hevy - Workout Tracker Gym Log (22→25)
+Top: LADDER Strength Training Plans (#1) · BitePal: Food Calorie Tracker (#2) · Oura (#3)
+Movers: 🆕 Heart Beat: Heart Rate Monitor (#16), 🆕 RISE: Sleep Tracker (#21) · ⬆ Sweatmates: Partner Fitness (9→7), ⬆ Aetna Health (12→10), ⬆ I am - Daily Affirmations (14→12), ⬆ AHEALTH: Get Healthy Get Paid (15→13), ⬆ BitePal: Food Calorie Tracker (3→2) · ⬇ Sweatcoin Walking Step Counter (18→25), ⬇ Hume Health (10→15), ⬇ Motivation - Daily quotes (20→23), ⬇ Hatch Sleep (4→6), ⬇ Garmin Connect™ (7→9)
 <!-- charts:end -->
 
 > Rules: top 25 of each chart, via the [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json) feeds (genre-filtered, decade-stable) with the [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/) preferred for the overall free chart. Keyless — no API keys, no scraping of private endpoints.
