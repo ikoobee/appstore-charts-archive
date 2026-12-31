@@ -11,42 +11,42 @@
 ## 今日榜单
 
 <!-- charts:start -->
-**2026-12-30** — US App Store, 25 positions per chart
+**2026-12-31** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
-Top: frenzy - friends only (#1) · Muse from Meta (#2) · TikTok Pro - Events (#3)
-Movers: ⬆ MyTSA PreCheck ID (13→6), ⬆ Google (23→18), ⬆ Google Gemini (18→15), ⬆ DoorDash: Food, Grocery, More (20→17), ⬆ Shop: Track, Pay, Discover (21→19) · ⬇ Walmart: Shopping & Savings (12→25), ⬇ HBO Max: Stream Movies & TV (17→20), ⬇ Netflix Game Controller (6→7), ⬇ ChatGPT (7→8), ⬇ PineDrama - Short Dramas (8→9)
+Top: frenzy - friends only (#1) · Trump Accounts: Official App (#2) · Muse from Meta (#3)
+Movers: ⬆ HBO Max: Stream Movies & TV (20→15), ⬆ Gmail - Email by Google (24→19), ⬆ TikTok - Videos, Shop & LIVE (23→20), ⬆ Trump Accounts: Official App (4→2), ⬆ MyTSA PreCheck ID (6→5) · ⬇ Shop: Track, Pay, Discover (19→22), ⬇ PineDrama - Short Dramas (9→11), ⬇ Threads (21→23), ⬇ Depop - Buy & Sell Clothes (23→25), ⬇ Muse from Meta (2→3)
 
 ### Top Grossing · Overall
 
 Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: ⬆ MONOPOLY GO! (11→6), ⬆ Facebook (22→19), ⬆ Gmail - Email by Google (24→21), ⬆ Crunchyroll (16→14), ⬆ Disney+ (18→16) · ⬇ Skylight App (15→24), ⬇ LinkedIn: Job Search & Career (21→25), ⬇ Kingshot (19→22), ⬇ Paramount+ (7→9), ⬇ Peacock TV: Stream TV & Movies (8→10)
+Movers: ⬆ Whiteout Survival (25→14), ⬆ Royal Match (12→10), ⬆ Kingshot (22→20), ⬆ MONOPOLY GO! (6→5) · ⬇ CapCut: Video & Photo Editor (18→22), ⬇ Peacock TV: Stream TV & Movies (10→12), ⬇ Crunchyroll (14→16), ⬇ Gmail - Email by Google (21→23), ⬇ Roblox (5→6)
 
 ### Free · Productivity
 
 Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
-Movers: ⬆ SocialLite-Block Reels&Shorts (19→15), ⬆ Microsoft Word (25→23), ⬆ Microsoft Authenticator (9→8), ⬆ Microsoft Outlook (14→13), ⬆ Google Sheets (18→17) · ⬇ Microsoft Copilot (15→18), ⬇ Google Antigravity (17→19), ⬇ Smart Home Manager (23→25), ⬇ Grok (8→9), ⬇ VPN - Super Unlimited Proxy (13→14)
+Movers: ⬆ Grok (9→7), ⬆ Microsoft Copilot (18→16), ⬆ Google Docs (21→19), ⬆ Google Drive (12→11), ⬆ Smart Home Manager (25→24) · ⬇ Grok Bot (7→9), ⬇ Google Antigravity (19→21), ⬇ Claude Duet by Anthropic (11→12), ⬇ HP (16→17), ⬇ Google Sheets (17→18)
 
 ### Free · Photo & Video
 
-Top: CapCut: Video & Photo Editor (#1) · Aura Frames (#2) · Instagram (#3)
-Movers: ⬆ SCRL: Photo Collage Maker (14→10), ⬆ TikTok Studio (25→21), ⬆ Canon PRINT (25→22), ⬆ Instagram (5→3), ⬆ Canva: AI Video & Photo Editor (13→11) · ⬇ KICK - Live Streaming (10→14), ⬇ DJI Mimo (21→24), ⬇ Skylight App (4→6), ⬇ Amazon Photos: Photo & Video (11→13), ⬇ Frameo (3→4)
+Top: CapCut: Video & Photo Editor (#1) · YouTube (#2) · Instagram (#3)
+Movers: ⬆ SCRL: Photo Collage Maker (10→4), ⬆ YouTube (5→2), ⬆ KICK - Live Streaming (14→11), ⬆ Edits: Video Editor (7→5), ⬆ Snapchat (9→7) · ⬇ Aura Frames (2→6), ⬇ Frameo (4→8), ⬇ Skylight App (6→10), ⬇ Picsart AI Photo Editor, Video (18→20), ⬇ Cantina: AI Video & Characters (8→9)
 
 ### Free · Utilities
 
 Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: 🆕 AR Ruler Measuring Tape：Metrix (#17) · ⬆ My Spectrum (23→14), ⬆ Clean Up Phone Storage: CleanX (22→19), ⬆ Google Authenticator (8→6), ⬆ Proton VPN: Fast & Secure (14→12), ⬆ Microsoft Edge (15→13) · ⬇ Tin Can - Companion App (13→20), ⬇ Connect IQ™ Store (18→24), ⬇ Sony | Sound Connect (12→16), ⬇ Blink Home Monitor (19→22), ⬇ Tuya: Smart Life, Smart Living (22→25)
+Movers: ⬆ Blink Home Monitor (22→18), ⬆ My Verizon (9→7), ⬆ Starlink (18→16), ⬆ Swipewipe: Photo Cleaner (21→19), ⬆ Universal TV Remote · (23→21) · ⬇ Tin Can - Companion App (20→22), ⬇ TV Remote - Universal Control (7→8), ⬇ Govee Home (8→9), ⬇ Proton VPN: Fast & Secure (12→13), ⬇ Sony | Sound Connect (16→17)
 
 ### Free · Finance
 
 Top: Trump Accounts: Official App (#1) · Capital One Mobile (#2) · Kalshi: Trade Sports & Events (#3)
-Movers: 🆕 GEICO Mobile - Car Insurance (#21) · ⬆ Wells Fargo Mobile® (18→15), ⬆ Intuit Credit Karma (25→22), ⬆ Capital One Mobile (4→2), ⬆ State Farm® (21→19), ⬆ Cash App (6→5) · ⬇ EveryDollar: Budget Management (19→25), ⬇ Polymarket: Trade Live Sports (15→18), ⬇ DFAS myPay (2→4), ⬇ PayPal - Pay, Send, Save (5→6), ⬇ Klarna: Smarter everyday money (11→12)
+Movers: 🆕 Flex - Split Your Rent & Bills (#17) · ⬆ SoFi: Mobile Bank & Investing (16→13), ⬆ EveryDollar: Budget Management (25→22), ⬆ Venmo (8→6), ⬆ Chase Mobile®: Bank & Invest (9→7), ⬆ Cash App (5→4) · ⬇ DFAS myPay (4→12), ⬇ Citi Mobile® (17→19), ⬇ GEICO Mobile - Car Insurance (21→23), ⬇ Dave: Credit, Cash & Money App (23→25), ⬇ Rocket Money - Bills & Budgets (7→8)
 
 ### Free · Health & Fitness
 
-Top: LADDER Strength Training Plans (#1) · BitePal: Food Calorie Tracker (#2) · Oura (#3)
-Movers: 🆕 Heart Beat: Heart Rate Monitor (#16), 🆕 RISE: Sleep Tracker (#21) · ⬆ Sweatmates: Partner Fitness (9→7), ⬆ Aetna Health (12→10), ⬆ I am - Daily Affirmations (14→12), ⬆ AHEALTH: Get Healthy Get Paid (15→13), ⬆ BitePal: Food Calorie Tracker (3→2) · ⬇ Sweatcoin Walking Step Counter (18→25), ⬇ Hume Health (10→15), ⬇ Motivation - Daily quotes (20→23), ⬇ Hatch Sleep (4→6), ⬇ Garmin Connect™ (7→9)
+Top: LADDER Strength Training Plans (#1) · Oura (#2) · BitePal: Food Calorie Tracker (#3)
+Movers: ⬆ I am - Daily Affirmations (12→6), ⬆ AHEALTH: Get Healthy Get Paid (13→8), ⬆ Motivation - Daily quotes (23→18), ⬆ Heart Beat: Heart Rate Monitor (16→13), ⬆ Oura (3→2) · ⬇ WeWard - Walking Rewards App (16→24), ⬇ Hatch Sleep (6→10), ⬇ Aetna Health (10→14), ⬇ Garmin Connect™ (9→12), ⬇ Sweatmates: Partner Fitness (7→9)
 <!-- charts:end -->
 
 > 规则：每榜 Top 25，经 [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json)（带品类过滤，十年稳定）抓取，总榜优先走 [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/)。免凭证——无需 API key，不碰私有端点。
