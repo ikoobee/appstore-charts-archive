@@ -9,42 +9,42 @@
 ## Today
 
 <!-- charts:start -->
-**2026-12-31** — US App Store, 25 positions per chart
+**2027-01-01** — US App Store, 25 positions per chart
 
 ### Free · Overall
 
-Top: frenzy - friends only (#1) · Trump Accounts: Official App (#2) · Muse from Meta (#3)
-Movers: ⬆ HBO Max: Stream Movies & TV (20→15), ⬆ Gmail - Email by Google (24→19), ⬆ TikTok - Videos, Shop & LIVE (23→20), ⬆ Trump Accounts: Official App (4→2), ⬆ MyTSA PreCheck ID (6→5) · ⬇ Shop: Track, Pay, Discover (19→22), ⬇ PineDrama - Short Dramas (9→11), ⬇ Threads (21→23), ⬇ Depop - Buy & Sell Clothes (23→25), ⬇ Muse from Meta (2→3)
+Top: Netflix Game Controller (#1) · Trump Accounts: Official App (#2) · frenzy - friends only (#3)
+Movers: 🆕 SCRL: Photo Collage Maker (#7), 🆕 Edits: Video Editor (#14), 🆕 Uber - Rides, Eats, Hotels (#16), 🆕 Lyft (#19), 🆕 Tesla Robotaxi (#22) · ⬆ Netflix Game Controller (8→1), ⬆ CapCut: Video & Photo Editor (12→8), ⬆ Amazon Prime Video (21→20) · ⬇ Google Gemini (16→21), ⬇ Google (18→23), ⬇ TikTok - Videos, Shop & LIVE (20→24), ⬇ Vinted: Pre-loved marketplace (6→9), ⬇ ChatGPT (7→10)
 
 ### Top Grossing · Overall
 
-Top: ChatGPT (#1) · TikTok - Videos, Shop & LIVE (#2) · YouTube (#3)
-Movers: ⬆ Whiteout Survival (25→14), ⬆ Royal Match (12→10), ⬆ Kingshot (22→20), ⬆ MONOPOLY GO! (6→5) · ⬇ CapCut: Video & Photo Editor (18→22), ⬇ Peacock TV: Stream TV & Movies (10→12), ⬇ Crunchyroll (14→16), ⬇ Gmail - Email by Google (21→23), ⬇ Roblox (5→6)
+Top: TikTok - Videos, Shop & LIVE (#1) · ChatGPT (#2) · YouTube (#3)
+Movers: ⬆ Kingshot (20→12), ⬆ Tinder Dating App: Date & Chat (24→19), ⬆ Royal Match (10→8), ⬆ TikTok - Videos, Shop & LIVE (2→1), ⬆ MONOPOLY GO! (5→4) · ⬇ Facebook (19→23), ⬇ Duolingo: Learn Languages (4→6), ⬇ Peacock TV: Stream TV & Movies (12→14), ⬇ Gossip Harbor®: Merge & Story (13→15), ⬇ HBO Max: Stream Movies & TV (18→20)
 
 ### Free · Productivity
 
 Top: Muse from Meta (#1) · ChatGPT (#2) · Claude by Anthropic (#3)
-Movers: ⬆ Grok (9→7), ⬆ Microsoft Copilot (18→16), ⬆ Google Docs (21→19), ⬆ Google Drive (12→11), ⬆ Smart Home Manager (25→24) · ⬇ Grok Bot (7→9), ⬇ Google Antigravity (19→21), ⬇ Claude Duet by Anthropic (11→12), ⬇ HP (16→17), ⬇ Google Sheets (17→18)
+Movers: 🆕 Pixa - Year in Pixels (#23) · ⬆ Google Antigravity (21→19), ⬆ Grok Bot (9→8), ⬆ VPN - Super Unlimited Proxy (14→13), ⬆ SocialLite-Block Reels&Shorts (15→14), ⬆ HP (17→16) · ⬇ Microsoft Outlook (13→15), ⬇ Google Calendar: Get Organized (20→22), ⬇ Microsoft Authenticator (8→9), ⬇ Microsoft Copilot (16→17), ⬇ Google Docs (19→20)
 
 ### Free · Photo & Video
 
-Top: CapCut: Video & Photo Editor (#1) · YouTube (#2) · Instagram (#3)
-Movers: ⬆ SCRL: Photo Collage Maker (10→4), ⬆ YouTube (5→2), ⬆ KICK - Live Streaming (14→11), ⬆ Edits: Video Editor (7→5), ⬆ Snapchat (9→7) · ⬇ Aura Frames (2→6), ⬇ Frameo (4→8), ⬇ Skylight App (6→10), ⬇ Picsart AI Photo Editor, Video (18→20), ⬇ Cantina: AI Video & Characters (8→9)
+Top: SCRL: Photo Collage Maker (#1) · CapCut: Video & Photo Editor (#2) · Edits: Video Editor (#3)
+Movers: 🆕 Reels Maker for Instagram BEAT (#24) · ⬆ ReelMe: AI Photo & Video (22→11), ⬆ FaceAlly: AI Baby & Age Editor (20→14), ⬆ Dazz Cam - Vintage Camera (25→20), ⬆ SCRL: Photo Collage Maker (4→1), ⬆ Edits: Video Editor (5→3) · ⬇ KICK - Live Streaming (11→17), ⬇ YouTube Studio (16→21), ⬇ WayShot:Aesthetic Photo Editor (18→22), ⬇ YouTube (2→5), ⬇ Picsart AI Photo Editor, Video (20→23)
 
 ### Free · Utilities
 
 Top: frenzy - friends only (#1) · Google (#2) · Google Chrome (#3)
-Movers: ⬆ Blink Home Monitor (22→18), ⬆ My Verizon (9→7), ⬆ Starlink (18→16), ⬆ Swipewipe: Photo Cleaner (21→19), ⬆ Universal TV Remote · (23→21) · ⬇ Tin Can - Companion App (20→22), ⬇ TV Remote - Universal Control (7→8), ⬇ Govee Home (8→9), ⬇ Proton VPN: Fast & Secure (12→13), ⬇ Sony | Sound Connect (16→17)
+Movers: 🆕 Wordbox: Text,Voice&Translate (#17), 🆕 Simple Phone: Minimal Launcher (#22), 🆕 RingTune Studio: Maker&Editor (#25) · ⬆ TV Remote Control · Universal (24→20), ⬆ TV Remote - Universal Control (8→5), ⬆ Proton VPN: Fast & Secure (13→10), ⬆ Starlink (16→13), ⬆ Universal TV Remote · (21→19) · ⬇ Sony | Sound Connect (17→23), ⬇ Blink Home Monitor (18→24), ⬇ Microsoft Edge (12→15), ⬇ Xfinity (15→18), ⬇ Google Authenticator (6→8)
 
 ### Free · Finance
 
-Top: Trump Accounts: Official App (#1) · Capital One Mobile (#2) · Kalshi: Trade Sports & Events (#3)
-Movers: 🆕 Flex - Split Your Rent & Bills (#17) · ⬆ SoFi: Mobile Bank & Investing (16→13), ⬆ EveryDollar: Budget Management (25→22), ⬆ Venmo (8→6), ⬆ Chase Mobile®: Bank & Invest (9→7), ⬆ Cash App (5→4) · ⬇ DFAS myPay (4→12), ⬇ Citi Mobile® (17→19), ⬇ GEICO Mobile - Car Insurance (21→23), ⬇ Dave: Credit, Cash & Money App (23→25), ⬇ Rocket Money - Bills & Budgets (7→8)
+Top: Trump Accounts: Official App (#1) · Kalshi: Trade Sports & Events (#2) · Capital One Mobile (#3)
+Movers: ⬆ Flex - Split Your Rent & Bills (17→14), ⬆ Progressive (14→12), ⬆ Fidelity Investments (15→13), ⬆ Polymarket: Trade Live Sports (18→16), ⬆ Grant Cash Advance (24→22) · ⬇ DFAS myPay (12→18), ⬇ SoFi: Mobile Bank & Investing (13→15), ⬇ GEICO Mobile - Car Insurance (23→25), ⬇ Capital One Mobile (2→3), ⬇ Wells Fargo Mobile® (16→17)
 
 ### Free · Health & Fitness
 
-Top: LADDER Strength Training Plans (#1) · Oura (#2) · BitePal: Food Calorie Tracker (#3)
-Movers: ⬆ I am - Daily Affirmations (12→6), ⬆ AHEALTH: Get Healthy Get Paid (13→8), ⬆ Motivation - Daily quotes (23→18), ⬆ Heart Beat: Heart Rate Monitor (16→13), ⬆ Oura (3→2) · ⬇ WeWard - Walking Rewards App (16→24), ⬇ Hatch Sleep (6→10), ⬇ Aetna Health (10→14), ⬇ Garmin Connect™ (9→12), ⬇ Sweatmates: Partner Fitness (7→9)
+Top: LADDER Strength Training Plans (#1) · Oura (#2) · Planet Fitness (#3)
+Movers: ⬆ Motivation - Daily quotes (18→13), ⬆ MenuFit - Healthy Food & Deals (11→8), ⬆ I am - Daily Affirmations (6→4), ⬆ Garmin Connect™ (12→10), ⬆ Aetna Health (14→12) · ⬇ Hatch Sleep (10→17), ⬇ ClassPass: Fitness & Wellness (17→22), ⬇ AHEALTH: Get Healthy Get Paid (8→11), ⬇ MyFitnessPal: Calorie Counter (22→25), ⬇ BitePal: Food Calorie Tracker (3→5)
 <!-- charts:end -->
 
 > Rules: top 25 of each chart, via the [Apple iTunes RSS](https://itunes.apple.com/us/rss/topfreeapplications/limit=25/json) feeds (genre-filtered, decade-stable) with the [Apple Marketing Tools API](https://developer.apple.com/marketing-tools/app-store/) preferred for the overall free chart. Keyless — no API keys, no scraping of private endpoints.
